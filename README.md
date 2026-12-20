@@ -1,49 +1,32 @@
-# Fate/EXTRA Record ultrawide helper
+# Fate/EXTRA Record Ultrawide
 
-A small UE4SS Lua mod that removes camera-level aspect-ratio constraints and asks Unreal Engine to preserve vertical FOV. It was made for the Windows demo of **Fate/EXTRA Record**.
+A UE4SS mod for the Windows demo of **Fate/EXTRA Record**. It removes camera aspect-ratio constraints and keeps vertical field of view, including during dialogue camera changes.
 
-The mod was tested on a 3440×1440 display. The UI and camera framing looked right, and a one-frame pillarbox flash during a dialogue camera switch was fixed by configuring the incoming camera before the switch. Other resolutions and game updates have not been tested.
+## Download and install
 
-## Requirements
+Download the single all-in-one ZIP from [GitHub Releases](https://github.com/eldiablonegrogato/Fate-Extra-Record-Ultrawide/releases/latest). Extract its contents into the game's executable folder, `Record/Binaries/Win64` (the folder containing the game's shipping `.exe`), then launch the demo through Steam.
 
-- The Windows demo of Fate/EXTRA Record
-- [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases) (included in the all-in-one download)
+The ZIP includes UE4SS v4.0.0 and this mod. The mod starts automatically; no `mods.txt` editing is needed.
 
-The mod-only download contains only the mod files. The all-in-one download also includes the official UE4SS v4.0.0 package under its MIT license. Neither download contains game files or the game's assets.
+**Already using UE4SS or other UE4SS mods?** Back up your existing `ue4ss` folder and `dwmapi.dll` before extracting. The all-in-one package may replace matching UE4SS files or settings. The source-only mod folder is available at `Mods/FateUltrawide` if you prefer to install it into an existing setup manually.
 
-## Install
+## Disable or remove
 
-1. For the all-in-one download, extract its contents into `Record/Binaries/Win64`. For the mod-only download, install UE4SS there first, then copy `FateUltrawide` into `Record/Binaries/Win64/ue4ss/Mods/`.
-2. UE4SS starts the mod automatically because its folder contains `enabled.txt`. On older UE4SS versions that do not support this marker, add this line to `Record/Binaries/Win64/ue4ss/Mods/mods.txt`:
+To disable the mod, remove `ue4ss/Mods/FateUltrawide/enabled.txt`. To remove the mod, delete `ue4ss/Mods/FateUltrawide`. Only remove `dwmapi.dll` and the `ue4ss` folder if this package installed them and no other UE4SS mods or settings are stored there.
 
-   ```text
-   FateUltrawide : 1
-   ```
+## Compatibility
 
-   Keep any existing entries in `mods.txt`.
-3. Launch the demo through Steam.
-
-## Remove or disable
-
-To disable the mod, remove or rename its `enabled.txt` file (or set `FateUltrawide : 0` in `mods.txt`). To remove it, delete `ue4ss/Mods/FateUltrawide`. The all-in-one package is intended for a fresh UE4SS install; if you already use UE4SS or other UE4SS mods, use the mod-only download so your existing files and settings are not replaced.
+Tested on the Windows demo at 3440×1440. Other resolutions and game updates have not been tested.
 
 ## What it changes
 
-- Sets `ULocalPlayer.AspectRatioAxisConstraint` to `AspectRatio_MaintainYFOV` (enum value `0`).
-- Disables `bConstrainAspectRatio` on camera components.
-- Disables `bDefaultConstrainAspectRatio` on player camera managers.
-- Prepares the incoming camera before Unreal switches to its view target.
-- Reapplies these settings when relevant Unreal objects are created, after map loads, and during engine ticks as a fallback.
+- Sets `ULocalPlayer.AspectRatioAxisConstraint` to `AspectRatio_MaintainYFOV`.
+- Disables `bConstrainAspectRatio` on camera components and `bDefaultConstrainAspectRatio` on player camera managers.
+- Prepares the incoming camera before Unreal switches to its view target and reapplies settings after relevant objects are created, after map loads, and during engine ticks as a fallback.
 
-## Troubleshooting
-
-- If nothing changes, confirm UE4SS starts and that `ue4ss/Mods/FateUltrawide/enabled.txt` exists.
-- Game updates or Steam file verification may remove UE4SS files; reinstall UE4SS if needed.
-- Disable the mod by changing the entry to `FateUltrawide : 0` if you see crashes or unexpected framing.
-
-This is an unofficial community mod and is not affiliated with TYPE-MOON, Aniplex, or the UE4SS project.
+This is an unofficial community mod and is not affiliated with TYPE-MOON, Aniplex, or UE4SS.
 
 ## License
 
-The files in this repository are licensed under the MIT License. UE4SS is a separate project with its own license.
+The mod source in this repository is licensed under the MIT License. The all-in-one release also includes UE4SS v4.0.0 under its own MIT License. Neither the source repository nor the release includes game files or game assets.
 
