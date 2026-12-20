@@ -4,7 +4,11 @@ A UE4SS mod for the Windows demo of **Fate/EXTRA Record**. It removes camera asp
 
 ## Download and install
 
-Download the release ZIP from [GitHub Releases](https://github.com/eldiablonegrogato/Fate-Extra-Record-Ultrawide/releases/latest). Extract its contents into the game's executable folder, `Record/Binaries/Win64` (the folder containing the game's shipping `.exe`), then launch the demo through Steam.
+Download the release ZIP from [GitHub Releases](https://github.com/eldiablonegrogato/Fate-Extra-Record-Ultrawide/releases/latest). Extract all ZIP contents into:
+
+`<Steam library>\steamapps\common\Fate EXTRA Record Demo\Record\Binaries\Win64`
+
+For a default Steam install, this is usually `C:\Program Files (x86)\Steam\steamapps\common\Fate EXTRA Record Demo\Record\Binaries\Win64`. If your Steam library is on another drive, use that library's path. The folder should contain the game's shipping `.exe`. Launch the demo through Steam after extraction.
 
 The ZIP includes [UE4SS v4.0.0](https://github.com/UE4SS-RE/RE-UE4SS) and this mod. The mod starts automatically; no `mods.txt` editing is needed.
 
