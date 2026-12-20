@@ -7,26 +7,25 @@ The mod was tested on a 3440×1440 display. The UI and camera framing looked rig
 ## Requirements
 
 - The Windows demo of Fate/EXTRA Record
-- [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases), installed separately
+- [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases) (included in the all-in-one download)
 
-This repository contains only the mod files. It does not contain UE4SS, game files, or the game's assets.
+The mod-only download contains only the mod files. The all-in-one download also includes the official UE4SS v4.0.0 package under its MIT license. Neither download contains game files or the game's assets.
 
 ## Install
 
-1. Install UE4SS in `Record/Binaries/Win64` using the UE4SS release instructions. The current UE4SS layout places a `dwmapi.dll` and a `ue4ss` folder beside the game executable.
-2. Copy `Mods/FateUltrawide` from this repository into `Record/Binaries/Win64/ue4ss/Mods/`.
-3. Add this line to `Record/Binaries/Win64/ue4ss/Mods/mods.txt`:
+1. For the all-in-one download, extract its contents into `Record/Binaries/Win64`. For the mod-only download, install UE4SS there first, then copy `FateUltrawide` into `Record/Binaries/Win64/ue4ss/Mods/`.
+2. UE4SS starts the mod automatically because its folder contains `enabled.txt`. On older UE4SS versions that do not support this marker, add this line to `Record/Binaries/Win64/ue4ss/Mods/mods.txt`:
 
    ```text
    FateUltrawide : 1
    ```
 
    Keep any existing entries in `mods.txt`.
-4. Launch the demo through Steam.
+3. Launch the demo through Steam.
 
 ## Remove or disable
 
-To disable the mod, change its entry in `mods.txt` to `FateUltrawide : 0`. To remove it, delete `ue4ss/Mods/FateUltrawide` and remove that entry. To remove UE4SS as well, follow the UE4SS uninstall instructions and remove only the UE4SS files you installed.
+To disable the mod, remove or rename its `enabled.txt` file (or set `FateUltrawide : 0` in `mods.txt`). To remove it, delete `ue4ss/Mods/FateUltrawide`. The all-in-one package is intended for a fresh UE4SS install; if you already use UE4SS or other UE4SS mods, use the mod-only download so your existing files and settings are not replaced.
 
 ## What it changes
 
@@ -38,7 +37,7 @@ To disable the mod, change its entry in `mods.txt` to `FateUltrawide : 0`. To re
 
 ## Troubleshooting
 
-- If nothing changes, confirm UE4SS starts and that `FateUltrawide : 1` appears in `Mods/mods.txt`.
+- If nothing changes, confirm UE4SS starts and that `ue4ss/Mods/FateUltrawide/enabled.txt` exists.
 - Game updates or Steam file verification may remove UE4SS files; reinstall UE4SS if needed.
 - Disable the mod by changing the entry to `FateUltrawide : 0` if you see crashes or unexpected framing.
 
@@ -47,3 +46,4 @@ This is an unofficial community mod and is not affiliated with TYPE-MOON, Aniple
 ## License
 
 The files in this repository are licensed under the MIT License. UE4SS is a separate project with its own license.
+
