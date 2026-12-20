@@ -4,11 +4,11 @@ A UE4SS mod for the Windows demo of **Fate/EXTRA Record**. It removes camera asp
 
 ## Download and install
 
-Download the single all-in-one ZIP from [GitHub Releases](https://github.com/eldiablonegrogato/Fate-Extra-Record-Ultrawide/releases/latest). Extract its contents into the game's executable folder, `Record/Binaries/Win64` (the folder containing the game's shipping `.exe`), then launch the demo through Steam.
+Download the release ZIP from [GitHub Releases](https://github.com/eldiablonegrogato/Fate-Extra-Record-Ultrawide/releases/latest). Extract its contents into the game's executable folder, `Record/Binaries/Win64` (the folder containing the game's shipping `.exe`), then launch the demo through Steam.
 
-The ZIP includes UE4SS v4.0.0 and this mod. The mod starts automatically; no `mods.txt` editing is needed.
+The ZIP includes [UE4SS v4.0.0](https://github.com/UE4SS-RE/RE-UE4SS) and this mod. The mod starts automatically; no `mods.txt` editing is needed.
 
-**Already using UE4SS or other UE4SS mods?** Back up your existing `ue4ss` folder and `dwmapi.dll` before extracting. The all-in-one package may replace matching UE4SS files or settings. The source-only mod folder is available at `Mods/FateUltrawide` if you prefer to install it into an existing setup manually.
+**Already using UE4SS or other UE4SS mods?** Back up your existing `ue4ss` folder and `dwmapi.dll` before extracting. The release package may replace matching UE4SS files or settings. The source-only mod folder is available at `Mods/FateUltrawide` if you prefer to install it into an existing setup manually.
 
 ## Disable or remove
 
@@ -28,5 +28,5 @@ This is an unofficial community mod and is not affiliated with TYPE-MOON, Aniple
 
 ## License
 
-The mod source in this repository is licensed under the MIT License. The all-in-one release also includes UE4SS v4.0.0 under its own MIT License. Neither the source repository nor the release includes game files or game assets.
+The mod source in this repository is licensed under the MIT License. The release also includes UE4SS v4.0.0 under its own MIT License. Neither the source repository nor the release includes game files or game assets.
 
